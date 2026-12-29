@@ -1,0 +1,63 @@
+#include <stdio.h>
+
+/*
+    FUNCTIONS IN C
+
+    A function is a block of code that performs a specific task.
+
+    Advantages:
+    1. Reduces repetition of code.
+    2. Makes programs easier to understand.
+    3. Allows code to be reused.
+
+    Types of functions:
+    1. Library functions (printf, scanf, etc.)
+    2. User-defined functions
+
+    Four forms of user-defined functions:
+    1. No arguments and no return value
+    2. Arguments and no return value
+    3. No arguments and return value
+    4. Arguments and return value
+*/
+
+// 1. No arguments and no return value
+void greet()
+{
+    printf("Hello!\n");
+}
+
+// 2. Arguments and no return value
+void add(int a, int b)
+{
+    printf("Sum = %d\n", a + b);
+}
+
+// 3. No arguments and return value
+int getNumber()
+{
+    return 10;
+}
+
+// 4. Arguments and return value
+int multiply(int a, int b)
+{
+    return a * b;
+}
+
+int main()
+{
+    // Function calls
+
+    greet();
+
+    add(5, 3);
+
+    int number = getNumber();
+    printf("Number = %d\n", number);
+
+    int product = multiply(4, 6);
+    printf("Product = %d\n", product);
+
+    return 0;
+}
