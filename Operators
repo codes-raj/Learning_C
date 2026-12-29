@@ -1,0 +1,38 @@
+#include<stdio.h>
+
+int main(){
+
+    int x=2;
+    int y=3;
+    int z=0;
+
+// Assignment Operator :
+
+    x=4;
+
+// Arithmetic Operators :
+
+    z = x + y;
+    z = x - y;
+    z = x * y;
+    z = x / y;
+    z = x % y;
+
+// Increment / Decrement :
+
+    x++;
+    ++x;
+    x--;
+    --x;
+
+// Augmented Assignment Operators :
+
+    x+=3;
+    x-=3;
+    x*=2;
+    x/=2;
+    x%=4;
+    
+
+    return 0;
+}
