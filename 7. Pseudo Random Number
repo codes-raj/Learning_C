@@ -1,0 +1,39 @@
+#include <stdio.h>
+#include <stdlib.h>  // rand() and srand()
+#include <time.h>    // time()
+
+/*
+    PSEUDO RANDOM NUMBER IN C
+
+    rand() generates a pseudo-random number.
+
+    srand() sets the seed for rand().
+
+    time(NULL) provides the current time as a seed,
+    helping produce different numbers on each run.
+
+    Formula for a range:
+    rand() % (max - min + 1) + min
+*/
+
+int main(void)
+{
+    // Set the seed once
+    srand(time(NULL));
+
+    // Generate a number between 1 and 100
+    int number = rand() % 100 + 1;
+
+    printf("Random number = %d\n", number);
+
+    // Generate 5 random numbers between 1 and 10
+    printf("Random numbers from 1 to 10:\n");
+
+    for (int i = 1; i <= 5; i++)
+    {
+        printf("%d\n", rand() % 10 + 1);
+    }
+
+
+    return 0;
+}
