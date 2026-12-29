@@ -1,0 +1,40 @@
+#include <stdio.h>
+#include <math.h>
+
+int main(void) {
+    float x = 45;
+
+    printf("Original: %f\n", x);
+
+    x = sqrt(x);
+    printf("sqrt: %f\n", x);
+
+    x = pow(x, 4);
+    printf("pow: %f\n", x);
+
+    x = round(x);
+    printf("round: %f\n", x);
+
+    x = ceil(x);
+    printf("ceil: %f\n", x);
+
+    x = floor(x);
+    printf("floor: %f\n", x);
+
+    x = fabs(x);
+    printf("abs: %f\n", x);
+
+    x = log(x);
+    printf("log: %f\n", x);
+
+    x = sin(x);
+    printf("sin: %f\n", x);
+
+    x = cos(x);
+    printf("cos: %f\n", x);
+
+    x = tan(x);
+    printf("tan: %f\n", x);
+
+    return 0;
+}
