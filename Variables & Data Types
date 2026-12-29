@@ -1,0 +1,58 @@
+#include<stdio.h>
+include<stdbool.h>
+
+int main(){
+
+// Integers : %d
+
+    int age=25;
+    int year=2025;
+
+    printf("You are %d years old\n",age);
+    printf("The year is %d \n",year);
+
+// Floating Points : %f
+
+    float gpa=2.5;
+    float price=19.99;
+    float temperature= -10.1;
+
+    printf("Your gpa is %f\n",gpa);
+    printf("The price is %f.1\n",price);
+    printf("The temperature is %f°F\n",temperature);
+
+// Double : %lf
+
+    double pi=3.14159265358979;
+    double e=2.7182818284590;
+
+    printf("The value of pi is%lf",pi);
+    printf("The value of e is%.15lf",e);
+
+// Char : %c  ( '%s' for strings )
+
+    char grade='A';
+    char symbol='!';
+
+    printf("Your Grade is %c\n",grade);
+    printf("Your favourite symbol is %c\n",symbol);
+
+  //char[] : %s
+
+    char name[]="Raj Pakhare";
+    char food[]="pizza";
+
+    printf("Hello %s\n",name);
+    printf("Your favourite food is %s\n",food);
+
+// Boolean : %d  ( Must include header file - '#include<stdbool.h>' )
+
+    bool isOnline=true;  // or 1
+    bool isStudent=false;  // or 0
+
+    printf("%d",isOnline);
+    printf("%d",isStudent);
+    
+    
+    return 0;
+}
