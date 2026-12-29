@@ -32,6 +32,19 @@ int main(){
     x*=2;
     x/=2;
     x%=4;
+
+// Relational Operators:
+    ==  Equal to
+    !=  Not equal to
+    >   Greater than
+    <   Less than
+    >=  Greater than or equal to
+    <=  Less than or equal to
+
+// Logical Operators:
+    &&  AND
+    ||  OR
+    !   NOT
     
 
     return 0;
