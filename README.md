@@ -9,6 +9,7 @@ Learning C programming from scratch and building small projects.
 - Conditional Statements
 - Loops
 - Functions
+- Pseudo Random Number
 - Arrays
 - Pointers
 - Structures
