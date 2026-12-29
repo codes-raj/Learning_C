@@ -1,0 +1,137 @@
+#include <stdio.h>
+
+int main()
+{
+/*
+    CONDITIONAL STATEMENTS IN C
+
+    Conditional statements are used to make decisions
+    based on given conditions.
+
+    Types of conditional statements:
+
+    1. if
+       Executes code when the condition is true.
+
+    2. if-else
+       Executes one block if true and another if false.
+
+    3. else-if ladder
+       Checks multiple conditions.
+
+    4. Nested if
+       An if statement inside another if statement.
+
+    5. switch
+       Selects one case from multiple choices.
+
+    Relational Operators:
+    ==  Equal to
+    !=  Not equal to
+    >   Greater than
+    <   Less than
+    >=  Greater than or equal to
+    <=  Less than or equal to
+
+    Logical Operators:
+    &&  AND
+    ||  OR
+    !   NOT
+*/
+
+/*
+    CONDITIONAL STATEMENTS IN C
+
+    Conditional statements help a program make decisions.
+    There are five commonly used forms.
+*/
+
+
+// 1. IF STATEMENT
+// Executes code when the condition is true.
+
+    int age = 18;
+
+    if (age >= 18)
+    {
+        printf("You are an adult.\n");
+    }
+
+
+// 2. IF-ELSE STATEMENT
+// Executes one block if true and another if false.
+
+    int number = 7;
+
+    if (number % 2 == 0)
+    {
+        printf("Even number.\n");
+    }
+    else
+    {
+        printf("Odd number.\n");
+    }
+
+
+// 3. ELSE-IF LADDER
+// Checks multiple conditions.
+
+    int marks = 85;
+
+    if (marks >= 90)
+    {
+        printf("Grade A\n");
+    }
+    else if (marks >= 75)
+    {
+        printf("Grade B\n");
+    }
+    else if (marks >= 50)
+    {
+        printf("Grade C\n");
+    }
+    else
+    {
+        printf("Fail\n");
+    }
+
+
+// 4. NESTED IF
+// An if statement inside another if statement.
+
+    int a = 10, b = 20;
+
+    if (a > 0)
+    {
+        if (b > 0)
+        {
+            printf("Both numbers are positive.\n");
+        }
+    }
+
+
+// 5. SWITCH STATEMENT
+// Selects a case based on the value of an expression.
+
+    int choice = 2;
+
+    switch (choice)
+    {
+        case 1:
+            printf("Monday\n");
+            break;
+
+        case 2:
+            printf("Tuesday\n");
+            break;
+
+        case 3:
+            printf("Wednesday\n");
+            break;
+
+        default:
+            printf("Invalid choice.\n");
+    }
+
+    return 0;
+}
